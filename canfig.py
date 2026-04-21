@@ -1,7 +1,7 @@
 # config.py
 import os
 
-TOKEN = "8723737271:AAHN8Oobc-82iyOmiMn57tPKn1UyJtXKc7Q"
+TOKEN = "8748769543:AAGnnGUo9gtf-kZOU78utKzuPxl2pUAkjVk"
 ADMIN_IDS = [7594404110]
 
 FORCE_SUBSCRIBE_CHANNEL = "@Cukorrobert"

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ichancy-cukor-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: TOKEN
+        value: 8253770871:AAERgGREvGZm_yi5B6YEHoNoymFkRFLkejs
+      - key: ADMIN_IDS
+        value: "8614287147"
